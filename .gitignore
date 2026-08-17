@@ -1,0 +1,18 @@
+# 只把鐵人賽文章推上 GitHub；其餘本機工具與原始資料不進版控
+sources/
+output/
+.cursor/
+
+# 文章目錄裡的計數字數腳本
+articles/_*.py
+
+# 環境與快取
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
